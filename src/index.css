@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Global polish (Tailwind-based) ---- */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html {
+  @apply bg-neutral-950 text-neutral-100 antialiased;
+}
+
+a {
+  @apply text-indigo-400 hover:text-indigo-300;
+}
+
+/* Optional: consistent buttons if any bare <button> styles sneak in */
+button {
+  @apply rounded-xl font-medium transition-colors;
+}
